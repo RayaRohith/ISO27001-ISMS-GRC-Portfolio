@@ -1,6 +1,6 @@
 # CloudFin ISMS / Assurance Portfolio — One Page
-**Badr Karim | Cybersecurity Graduate (PSUT)**  
-**Target:** GRC / ISMS Assurance / Internal Audit Intern (US)
+**Raya Rohith Yadav**  
+
 
 ## Proof of capability (what I did)
 - Built ISO 27001-aligned ISMS baseline (scope, policy, risk method)
