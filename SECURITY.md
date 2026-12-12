@@ -9,7 +9,7 @@ If you believe you’ve found a security issue:
 1) Prefer **GitHub Security Advisories** (private disclosure) if available:
    Repo → **Security** → **Advisories** → **Report a vulnerability**
 2) Otherwise contact me via LinkedIn:
-   https://www.linkedin.com/in/badrkarim/
+   https://www.linkedin.com/in/raya-rohith-yadav-b71206204/
 
 Please include:
 - Description
