@@ -1,7 +1,7 @@
 # AUD-008 — Follow-Up Audit Report (CAPA Verification)
 **Document ID:** AUD-008  
 **Organization:** CloudFin Analytics (B2B SaaS)  
-**Audit Lead:** Badr Karim  
+**Audit Lead:** Raya Rohith Yadav 
 **Version:** v0.1  
 **Date:** 2026-02-07  
 
