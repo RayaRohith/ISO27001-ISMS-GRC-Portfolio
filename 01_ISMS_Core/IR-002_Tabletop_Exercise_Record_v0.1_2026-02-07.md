@@ -2,7 +2,7 @@
 **Record ID:** IR-002  
 **Scenario:** Compromised developer token leads to unauthorized repo access  
 **Date:** 2026-02-07  
-**Facilitator:** Badr Karim  
+**Facilitator:** Raya Rohith Yadav  
 **Attendees:** Security/GRC, Engineering Lead (Simulated), Platform/DevOps Lead (Simulated)
 
 ## Timeline Decisions

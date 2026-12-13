@@ -2,7 +2,7 @@
 **Record ID:** MR-001  
 **Organization:** CloudFin Analytics (B2B SaaS)  
 **Chair:** Management (Simulated)  
-**ISMS Owner:** Badr Karim  
+**ISMS Owner:** Raya Rohith Yadav  
 **Version:** v0.1  
 **Date:** 2026-02-07  
 
@@ -10,7 +10,7 @@
 
 ## 1. Attendees
 - Management (Simulated)
-- Security/GRC (Badr Karim)
+- Security/GRC (Raya Rohith Yadav)
 - Engineering Lead (Simulated)
 - Platform/DevOps Lead (Simulated)
 
@@ -36,5 +36,5 @@
 
 ## 4. Approval
 **Chair (Management):** Approved (Simulated) — 2026-02-07  
-**ISMS Owner (Badr Karim):** Approved — 2026-02-07  
+**ISMS Owner (Raya Rohith Yadav):** Approved — 2026-02-07  
 

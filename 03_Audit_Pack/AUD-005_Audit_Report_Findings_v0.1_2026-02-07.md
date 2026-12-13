@@ -2,7 +2,7 @@
 **Document ID:** AUD-005  
 **Title:** Internal Audit Report & Findings (ISMS Baseline Audit)  
 **Organization:** CloudFin Analytics (B2B SaaS)  
-**Audit Lead / Auditor:** Badr Karim  
+**Audit Lead / Auditor:** Raya Rohith Yadav  
 **Version:** v0.1  
 **Status:** Draft  
 **Report Date:** 2026-02-07  

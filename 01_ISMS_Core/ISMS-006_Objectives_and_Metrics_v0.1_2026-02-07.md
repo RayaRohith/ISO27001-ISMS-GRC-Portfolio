@@ -2,7 +2,7 @@
 **Document ID:** ISMS-006  
 **Title:** Information Security Objectives & Metrics  
 **Organization:** CloudFin Analytics (B2B SaaS)  
-**Owner:** Badr Karim  
+**Owner:** Raya Rohith Yadav  
 **Version:** v0.1  
 **Status:** Draft  
 **Date:** 2026-02-07  

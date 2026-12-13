@@ -2,7 +2,7 @@
 **Document ID:** ISMS-002  
 **Title:** Information Security (ISMS) Policy  
 **Organization:** CloudFin Analytics (B2B SaaS)  
-**Owner:** Badr Karim  
+**Owner:** Raya Rohith Yadav  
 **Version:** v0.1  
 **Status:** Draft  
 **Date:** 2026-02-07  

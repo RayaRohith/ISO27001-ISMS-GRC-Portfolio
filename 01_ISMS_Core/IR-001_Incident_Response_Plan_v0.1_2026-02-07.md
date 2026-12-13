@@ -1,7 +1,7 @@
 # IR-001 — Incident Response Plan
 **Document ID:** IR-001  
 **Organization:** CloudFin Analytics (B2B SaaS)  
-**Owner:** Security/GRC (Badr Karim)  
+**Owner:** Security/GRC (Raya Rohith Yadav)  
 **Version:** v0.1  
 **Status:** Draft  
 **Date:** 2026-02-07  
@@ -24,6 +24,6 @@ Provide a consistent process to detect, triage, contain, eradicate, recover, and
 
 ## 4. Roles
 - Incident Lead: Platform/DevOps (Simulated)
-- Security Lead: Badr Karim
+- Security Lead: Raya Rohith Yadav
 - Communications: Management (Simulated)
 

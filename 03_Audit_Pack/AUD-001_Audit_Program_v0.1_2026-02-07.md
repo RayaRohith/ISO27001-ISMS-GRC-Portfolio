@@ -2,7 +2,7 @@
 **Document ID:** AUD-001  
 **Title:** Internal Audit Program (ISMS)  
 **Organization:** CloudFin Analytics (B2B SaaS)  
-**Owner:** Badr Karim  
+**Owner:** Raya Rohith Yadav  
 **Version:** v0.1  
 **Status:** Draft  
 **Date:** 2026-02-07  
@@ -38,7 +38,7 @@ The ISMS will be audited at least quarterly. The schedule below is risk-based an
 - **Q4 Internal Audit:** 2026-11-13 (full ISMS readiness review)
 
 ## 5. Roles, Independence, and Competence
-- **Audit Lead / Auditor:** Badr Karim (Security/GRC)
+- **Audit Lead / Auditor:** Raya Rohith Yadav (Security/GRC)
 - Where independence is needed beyond a single-person scenario, review/approval of audit outputs can be performed by a designated management role (simulated for portfolio purposes).
 - Auditor competence is supported through ISO 27001 study and structured audit method, including evidence-based sampling and formal findings documentation.
 

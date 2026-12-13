@@ -2,7 +2,7 @@
 **Document ID:** AUD-002  
 **Title:** Internal Audit Plan (ISMS Baseline Audit)  
 **Organization:** CloudFin Analytics (B2B SaaS)  
-**Owner / Audit Lead:** Badr Karim  
+**Owner / Audit Lead:** Raya Rohith Yadav  
 **Version:** v0.1  
 **Status:** Draft  
 **Date:** 2026-02-07  
@@ -31,7 +31,7 @@ The audit does not attempt to validate all technical controls in-depth; it valid
 - Evidence records in EV-INDEX (EV-###)
 
 ## 4. Audit Team and Auditees
-- **Audit Lead / Auditor:** Badr Karim
+- **Audit Lead / Auditor:** Raya Rohith Yadav
 - **Auditees (scenario roles):** Engineering Lead, Platform/DevOps Lead, Customer Support Lead, Management (simulated)
 
 ## 5. Audit Method and Sampling

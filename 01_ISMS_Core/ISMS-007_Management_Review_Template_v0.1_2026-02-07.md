@@ -2,7 +2,7 @@
 **Document ID:** ISMS-007  
 **Title:** Management Review Template (ISO 27001 Clause 9.3)  
 **Organization:** CloudFin Analytics (B2B SaaS)  
-**Owner:** Badr Karim  
+**Owner:** Raya Rohith Yadav  
 **Version:** v0.1  
 **Status:** Draft  
 **Date:** 2026-02-07  

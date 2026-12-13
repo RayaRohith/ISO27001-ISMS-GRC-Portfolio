@@ -4,7 +4,7 @@
 **Related Control:** Annex A A.8.4 (Access to source code)  
 **Organization:** CloudFin Analytics (B2B SaaS)  
 **Owner:** Platform/DevOps Lead (Simulated)  
-**ISMS Owner:** Badr Karim  
+**ISMS Owner:** Raya Rohith Yadav  
 **Version:** v0.1  
 **Status:** Draft  
 **Date:** 2026-02-07  

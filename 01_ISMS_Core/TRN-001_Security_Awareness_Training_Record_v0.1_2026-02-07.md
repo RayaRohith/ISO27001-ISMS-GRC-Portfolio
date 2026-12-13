@@ -2,7 +2,7 @@
 **Record ID:** TRN-001  
 **Title:** Security Awareness Training Record  
 **Organization:** CloudFin Analytics (B2B SaaS)  
-**Owner:** Security/GRC (Badr Karim)  
+**Owner:** Security/GRC (Raya Rohith Yadav)  
 **Version:** v0.1  
 **Status:** Final (Portfolio)  
 **Date:** 2026-02-07  
@@ -27,7 +27,7 @@
 ## 3. Completion Record
 | Person / Role | Date Completed | Acknowledgement |
 |---|---:|---|
-| Badr Karim (Security/GRC) | 2026-02-07 | Signed |
+| Raya Rohith Yadav (Security/GRC) | 2026-02-07 | Signed |
 | Engineering Lead (Simulated) | 2026-02-07 | Signed |
 | Platform/DevOps Lead (Simulated) | 2026-02-07 | Signed |
 | Customer Support Lead (Simulated) | 2026-02-07 | Signed |

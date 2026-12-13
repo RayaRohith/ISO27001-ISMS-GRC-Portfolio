@@ -1,7 +1,7 @@
 # SUP-003 — Supplier Security Assessment (GitHub)
 **Supplier:** GitHub  
 **Date:** 2026-02-07  
-**Assessor:** Badr Karim  
+**Assessor:** Raya Rohith Yadav  
 **Risk:** Medium (source code + ISMS documented information)
 
 ## Summary
